@@ -76,7 +76,6 @@ add chnroute6 2001:df5:1440::/48
 add chnroute6 2001:df5:2fc0::/48
 add chnroute6 2001:df5:4740::/48
 add chnroute6 2001:df5:4cc0::/48
-add chnroute6 2001:df5:5f80::/48
 add chnroute6 2001:df5:7800::/48
 add chnroute6 2001:df6:40::/48
 add chnroute6 2001:df6:100::/48
@@ -84,7 +83,6 @@ add chnroute6 2001:df6:5d00::/48
 add chnroute6 2001:df6:6800::/48
 add chnroute6 2001:df6:f400::/48
 add chnroute6 2001:df7:1480::/48
-add chnroute6 2001:df7:2b80::/48
 add chnroute6 2001:df7:6600::/48
 add chnroute6 2001:df7:d940::/48
 add chnroute6 2001:df7:e580::/48
@@ -805,6 +803,7 @@ add chnroute6 2402:8180::/32
 add chnroute6 2402:8260::/32
 add chnroute6 2402:8300::/32
 add chnroute6 2402:8380::/32
+add chnroute6 2402:8420::/32
 add chnroute6 2402:85c0::/32
 add chnroute6 2402:8800::/32
 add chnroute6 2402:8840::/32
